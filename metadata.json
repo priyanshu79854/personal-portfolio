@@ -1,0 +1,6 @@
+{
+  "name": "Personal Portfolio",
+  "description": "A full-stack professional personal portfolio website with MVC architecture, Node.js, Express, MongoDB, and Nodemailer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
